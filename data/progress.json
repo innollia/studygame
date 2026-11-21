@@ -507,20 +507,20 @@
     },
     "D16": {
       "innollia": {
-        "status": "todo",
-        "date": null,
-        "level": null,
-        "planned_min": null,
-        "actual_min": null,
-        "note": ""
+        "status": "done",
+        "date": "2026-11-19",
+        "level": "normal",
+        "planned_min": 75,
+        "actual_min": 75,
+        "note": "11/19 _https_www_ 계정으로 파이·자기 알림장과 일주일 계획표(독서·슈카월드·게임·개인사업자 등록 등) 작성, innollia로 '블로그 글쓰기' 보고. D16 과제는 보고에 없음."
       },
       "pai": {
-        "status": "todo",
-        "date": null,
-        "level": null,
-        "planned_min": null,
-        "actual_min": null,
-        "note": ""
+        "status": "done",
+        "date": "2026-11-19",
+        "level": "normal",
+        "planned_min": 75,
+        "actual_min": 75,
+        "note": "11/19 아안 알림장(마케팅 공부→일주일 계획 세우기)대로 A4 일주일 공부 계획표를 만들고, 첫 판(같은 문장 반복) 뒤 요일별 고친 판(마케팅 주제·편집 프롬프트·게임하기)까지 올림. D16 잼 평가 비교는 보고에 없음."
       }
     },
     "D17": {
